@@ -3,7 +3,7 @@ Allow: /
 Allow: /images/
 Allow: /assets/
 
-Sitemap: https://4m7d2xxcj42vy.kimi.page/sitemap.xml
+Sitemap: https://pighinelli-wq.github.io/pighinelli/sitemap.xml
 
 User-agent: Googlebot
 Allow: /
@@ -38,4 +38,4 @@ Allow: /
 User-agent: LinkedInBot
 Allow: /
 
-Host: https://4m7d2xxcj42vy.kimi.page
+Host: https://pighinelli-wq.github.io/pighinelli
